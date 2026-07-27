@@ -1,5 +1,7 @@
 # 💫 About Me:
+
 👋 Hi there, I'm Shubham Shrivastav 
+___________________________________________________________________________________________________________________________________
 Full Stack Developer • Android Developer • Software Engineer  Passionate about building modern web applications, scalable backend systems, and solving real-world problems. Always learning, always building. 🚀
 
 
